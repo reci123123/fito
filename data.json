@@ -1,0 +1,1892 @@
+{
+  "foods": {
+    "tavuk gogsu": {
+      "cal": 165,
+      "protein": 31,
+      "carb": 0,
+      "fat": 3.6,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "tavuk but": {
+      "cal": 226,
+      "protein": 25,
+      "carb": 0,
+      "fat": 15,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "tavuk kanat": {
+      "cal": 203,
+      "protein": 19,
+      "carb": 0,
+      "fat": 14,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "tavuk sote": {
+      "cal": 180,
+      "protein": 25,
+      "carb": 3,
+      "fat": 8,
+      "fiber": 1,
+      "sugar": 1,
+      "unit": "g"
+    },
+    "et doner": {
+      "cal": 250,
+      "protein": 20,
+      "carb": 12,
+      "fat": 15,
+      "fiber": 1,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "kiyma": {
+      "cal": 250,
+      "protein": 26,
+      "carb": 0,
+      "fat": 17,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "kofte": {
+      "cal": 280,
+      "protein": 22,
+      "carb": 8,
+      "fat": 19,
+      "fiber": 1,
+      "sugar": 1,
+      "unit": "g"
+    },
+    "dana eti": {
+      "cal": 250,
+      "protein": 26,
+      "carb": 0,
+      "fat": 17,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "kuzu eti": {
+      "cal": 294,
+      "protein": 25,
+      "carb": 0,
+      "fat": 21,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "somon": {
+      "cal": 208,
+      "protein": 20,
+      "carb": 0,
+      "fat": 13,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "hamsi": {
+      "cal": 148,
+      "protein": 20,
+      "carb": 0,
+      "fat": 7,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "ton baligi": {
+      "cal": 132,
+      "protein": 28,
+      "carb": 0,
+      "fat": 1,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "sardalya": {
+      "cal": 185,
+      "protein": 21,
+      "carb": 0,
+      "fat": 11,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "alabalik": {
+      "cal": 168,
+      "protein": 20,
+      "carb": 0,
+      "fat": 9,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "pilav": {
+      "cal": 130,
+      "protein": 2.7,
+      "carb": 28,
+      "fat": 0.3,
+      "fiber": 0.4,
+      "sugar": 0.1,
+      "unit": "g"
+    },
+    "bulgur pilavi": {
+      "cal": 83,
+      "protein": 3,
+      "carb": 19,
+      "fat": 0.2,
+      "fiber": 4.5,
+      "sugar": 0.1,
+      "unit": "g"
+    },
+    "makarna": {
+      "cal": 131,
+      "protein": 5,
+      "carb": 25,
+      "fat": 1.1,
+      "fiber": 1.8,
+      "sugar": 0.6,
+      "unit": "g"
+    },
+    "eriste": {
+      "cal": 138,
+      "protein": 4.5,
+      "carb": 25,
+      "fat": 2,
+      "fiber": 1.2,
+      "sugar": 0.8,
+      "unit": "g"
+    },
+    "ekmek": {
+      "cal": 265,
+      "protein": 9,
+      "carb": 49,
+      "fat": 3.2,
+      "fiber": 2.7,
+      "sugar": 5,
+      "unit": "g"
+    },
+    "simit": {
+      "cal": 290,
+      "protein": 9,
+      "carb": 52,
+      "fat": 5,
+      "fiber": 2.5,
+      "sugar": 6,
+      "unit": "g"
+    },
+    "borek": {
+      "cal": 330,
+      "protein": 8,
+      "carb": 35,
+      "fat": 18,
+      "fiber": 1.5,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "pide": {
+      "cal": 275,
+      "protein": 9,
+      "carb": 42,
+      "fat": 8,
+      "fiber": 2,
+      "sugar": 3,
+      "unit": "g"
+    },
+    "lahmacun": {
+      "cal": 220,
+      "protein": 10,
+      "carb": 30,
+      "fat": 7,
+      "fiber": 2,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "pizza": {
+      "cal": 266,
+      "protein": 11,
+      "carb": 33,
+      "fat": 10,
+      "fiber": 2.3,
+      "sugar": 3.6,
+      "unit": "g"
+    },
+    "hamburger": {
+      "cal": 295,
+      "protein": 17,
+      "carb": 30,
+      "fat": 14,
+      "fiber": 1.5,
+      "sugar": 5,
+      "unit": "g"
+    },
+    "patates kizartmasi": {
+      "cal": 312,
+      "protein": 3.4,
+      "carb": 41,
+      "fat": 15,
+      "fiber": 3.8,
+      "sugar": 0.3,
+      "unit": "g"
+    },
+    "patates": {
+      "cal": 77,
+      "protein": 2,
+      "carb": 17,
+      "fat": 0.1,
+      "fiber": 2.2,
+      "sugar": 0.8,
+      "unit": "g"
+    },
+    "sogan": {
+      "cal": 40,
+      "protein": 1.1,
+      "carb": 9,
+      "fat": 0.1,
+      "fiber": 1.7,
+      "sugar": 4.2,
+      "unit": "g"
+    },
+    "sarimsak": {
+      "cal": 149,
+      "protein": 6.4,
+      "carb": 33,
+      "fat": 0.5,
+      "fiber": 2.1,
+      "sugar": 1,
+      "unit": "g"
+    },
+    "domates": {
+      "cal": 18,
+      "protein": 0.9,
+      "carb": 3.9,
+      "fat": 0.2,
+      "fiber": 1.2,
+      "sugar": 2.6,
+      "unit": "g"
+    },
+    "salatalik": {
+      "cal": 15,
+      "protein": 0.7,
+      "carb": 3.6,
+      "fat": 0.1,
+      "fiber": 0.5,
+      "sugar": 1.7,
+      "unit": "g"
+    },
+    "biber": {
+      "cal": 20,
+      "protein": 0.9,
+      "carb": 4.6,
+      "fat": 0.2,
+      "fiber": 1.7,
+      "sugar": 2.4,
+      "unit": "g"
+    },
+    "havuc": {
+      "cal": 41,
+      "protein": 0.9,
+      "carb": 10,
+      "fat": 0.2,
+      "fiber": 2.8,
+      "sugar": 4.7,
+      "unit": "g"
+    },
+    "brokoli": {
+      "cal": 34,
+      "protein": 2.8,
+      "carb": 7,
+      "fat": 0.4,
+      "fiber": 2.6,
+      "sugar": 1.7,
+      "unit": "g"
+    },
+    "ispanak": {
+      "cal": 23,
+      "protein": 2.9,
+      "carb": 3.6,
+      "fat": 0.4,
+      "fiber": 2.2,
+      "sugar": 0.4,
+      "unit": "g"
+    },
+    "marul": {
+      "cal": 15,
+      "protein": 1.4,
+      "carb": 2.9,
+      "fat": 0.2,
+      "fiber": 1.3,
+      "sugar": 1.8,
+      "unit": "g"
+    },
+    "lahana": {
+      "cal": 25,
+      "protein": 1.3,
+      "carb": 6,
+      "fat": 0.1,
+      "fiber": 2.5,
+      "sugar": 3.2,
+      "unit": "g"
+    },
+    "kabak": {
+      "cal": 17,
+      "protein": 1.2,
+      "carb": 3.1,
+      "fat": 0.1,
+      "fiber": 1,
+      "sugar": 2.2,
+      "unit": "g"
+    },
+    "patlican": {
+      "cal": 25,
+      "protein": 1,
+      "carb": 6,
+      "fat": 0.2,
+      "fiber": 3,
+      "sugar": 3.5,
+      "unit": "g"
+    },
+    "fasulye": {
+      "cal": 31,
+      "protein": 1.8,
+      "carb": 7,
+      "fat": 0.1,
+      "fiber": 2.7,
+      "sugar": 3.6,
+      "unit": "g"
+    },
+    "bezelye": {
+      "cal": 81,
+      "protein": 5.4,
+      "carb": 14,
+      "fat": 0.4,
+      "fiber": 5.7,
+      "sugar": 5.7,
+      "unit": "g"
+    },
+    "misir": {
+      "cal": 86,
+      "protein": 3.2,
+      "carb": 19,
+      "fat": 1.2,
+      "fiber": 2.7,
+      "sugar": 6.3,
+      "unit": "g"
+    },
+    "mantar": {
+      "cal": 22,
+      "protein": 3.1,
+      "carb": 3.3,
+      "fat": 0.3,
+      "fiber": 1,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "elma": {
+      "cal": 52,
+      "protein": 0.3,
+      "carb": 14,
+      "fat": 0.2,
+      "fiber": 2.4,
+      "sugar": 10,
+      "unit": "g"
+    },
+    "muz": {
+      "cal": 89,
+      "protein": 1.1,
+      "carb": 23,
+      "fat": 0.3,
+      "fiber": 2.6,
+      "sugar": 12,
+      "unit": "g"
+    },
+    "portakal": {
+      "cal": 47,
+      "protein": 0.9,
+      "carb": 12,
+      "fat": 0.1,
+      "fiber": 2.4,
+      "sugar": 9,
+      "unit": "g"
+    },
+    "cilek": {
+      "cal": 32,
+      "protein": 0.7,
+      "carb": 8,
+      "fat": 0.3,
+      "fiber": 2,
+      "sugar": 5,
+      "unit": "g"
+    },
+    "uzum": {
+      "cal": 69,
+      "protein": 0.7,
+      "carb": 18,
+      "fat": 0.2,
+      "fiber": 0.9,
+      "sugar": 16,
+      "unit": "g"
+    },
+    "kiraz": {
+      "cal": 50,
+      "protein": 1,
+      "carb": 12,
+      "fat": 0.3,
+      "fiber": 1.6,
+      "sugar": 8,
+      "unit": "g"
+    },
+    "seftali": {
+      "cal": 39,
+      "protein": 0.9,
+      "carb": 10,
+      "fat": 0.3,
+      "fiber": 1.5,
+      "sugar": 8,
+      "unit": "g"
+    },
+    "kavun": {
+      "cal": 34,
+      "protein": 0.8,
+      "carb": 8,
+      "fat": 0.2,
+      "fiber": 0.9,
+      "sugar": 8,
+      "unit": "g"
+    },
+    "karpuz": {
+      "cal": 30,
+      "protein": 0.6,
+      "carb": 8,
+      "fat": 0.2,
+      "fiber": 0.4,
+      "sugar": 6,
+      "unit": "g"
+    },
+    "ananas": {
+      "cal": 50,
+      "protein": 0.5,
+      "carb": 13,
+      "fat": 0.1,
+      "fiber": 1.4,
+      "sugar": 10,
+      "unit": "g"
+    },
+    "avokado": {
+      "cal": 160,
+      "protein": 2,
+      "carb": 9,
+      "fat": 15,
+      "fiber": 7,
+      "sugar": 0.7,
+      "unit": "g"
+    },
+    "limon": {
+      "cal": 29,
+      "protein": 1.1,
+      "carb": 9,
+      "fat": 0.3,
+      "fiber": 2.8,
+      "sugar": 2.5,
+      "unit": "g"
+    },
+    "yumurta": {
+      "cal": 155,
+      "protein": 13,
+      "carb": 1.1,
+      "fat": 11,
+      "fiber": 0,
+      "sugar": 1.1,
+      "unit": "g"
+    },
+    "peynir": {
+      "cal": 402,
+      "protein": 25,
+      "carb": 1.3,
+      "fat": 33,
+      "fiber": 0,
+      "sugar": 0.5,
+      "unit": "g"
+    },
+    "lor peyniri": {
+      "cal": 98,
+      "protein": 11,
+      "carb": 3.4,
+      "fat": 4.3,
+      "fiber": 0,
+      "sugar": 3,
+      "unit": "g"
+    },
+    "sut": {
+      "cal": 42,
+      "protein": 3.4,
+      "carb": 5,
+      "fat": 1,
+      "fiber": 0,
+      "sugar": 5,
+      "unit": "ml"
+    },
+    "ayran": {
+      "cal": 40,
+      "protein": 2.5,
+      "carb": 4,
+      "fat": 1.5,
+      "fiber": 0,
+      "sugar": 3,
+      "unit": "ml"
+    },
+    "yoğurt": {
+      "cal": 59,
+      "protein": 10,
+      "carb": 3.6,
+      "fat": 0.4,
+      "fiber": 0,
+      "sugar": 3.2,
+      "unit": "g"
+    },
+    "zeytin": {
+      "cal": 145,
+      "protein": 1,
+      "carb": 3.8,
+      "fat": 15,
+      "fiber": 3.3,
+      "sugar": 0,
+      "unit": "g"
+    },
+    "zeytinyagi": {
+      "cal": 884,
+      "protein": 0,
+      "carb": 0,
+      "fat": 100,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "ml"
+    },
+    "tereyagi": {
+      "cal": 717,
+      "protein": 0.9,
+      "carb": 0.1,
+      "fat": 81,
+      "fiber": 0,
+      "sugar": 0.1,
+      "unit": "g"
+    },
+    "bal": {
+      "cal": 304,
+      "protein": 0.3,
+      "carb": 82,
+      "fat": 0,
+      "fiber": 0.2,
+      "sugar": 82,
+      "unit": "g"
+    },
+    "recel": {
+      "cal": 278,
+      "protein": 0.4,
+      "carb": 69,
+      "fat": 0.1,
+      "fiber": 1,
+      "sugar": 48,
+      "unit": "g"
+    },
+    "tahin": {
+      "cal": 595,
+      "protein": 17,
+      "carb": 21,
+      "fat": 54,
+      "fiber": 9.3,
+      "sugar": 0.5,
+      "unit": "g"
+    },
+    "pekmez": {
+      "cal": 290,
+      "protein": 0.3,
+      "carb": 70,
+      "fat": 0.1,
+      "fiber": 0.5,
+      "sugar": 60,
+      "unit": "g"
+    },
+    "ceviz": {
+      "cal": 654,
+      "protein": 15,
+      "carb": 14,
+      "fat": 65,
+      "fiber": 6.7,
+      "sugar": 2.6,
+      "unit": "g"
+    },
+    "findik": {
+      "cal": 628,
+      "protein": 15,
+      "carb": 17,
+      "fat": 61,
+      "fiber": 9.7,
+      "sugar": 4.3,
+      "unit": "g"
+    },
+    "badem": {
+      "cal": 579,
+      "protein": 21,
+      "carb": 22,
+      "fat": 50,
+      "fiber": 12.5,
+      "sugar": 4.4,
+      "unit": "g"
+    },
+    "fistik": {
+      "cal": 567,
+      "protein": 26,
+      "carb": 16,
+      "fat": 49,
+      "fiber": 8.5,
+      "sugar": 4.7,
+      "unit": "g"
+    },
+    "kuru uzum": {
+      "cal": 299,
+      "protein": 3.1,
+      "carb": 79,
+      "fat": 0.5,
+      "fiber": 3.7,
+      "sugar": 59,
+      "unit": "g"
+    },
+    "kuru kayisi": {
+      "cal": 241,
+      "protein": 3.4,
+      "carb": 63,
+      "fat": 0.5,
+      "fiber": 7.3,
+      "sugar": 53,
+      "unit": "g"
+    },
+    "nohut": {
+      "cal": 164,
+      "protein": 8.9,
+      "carb": 27,
+      "fat": 2.6,
+      "fiber": 7.6,
+      "sugar": 4.8,
+      "unit": "g"
+    },
+    "mercimek": {
+      "cal": 116,
+      "protein": 9,
+      "carb": 20,
+      "fat": 0.4,
+      "fiber": 7.9,
+      "sugar": 1.8,
+      "unit": "g"
+    },
+    "fasulye kuru": {
+      "cal": 333,
+      "protein": 24,
+      "carb": 60,
+      "fat": 0.9,
+      "fiber": 24,
+      "sugar": 3.6,
+      "unit": "g"
+    },
+    "bulgur": {
+      "cal": 342,
+      "protein": 12,
+      "carb": 76,
+      "fat": 1.3,
+      "fiber": 12,
+      "sugar": 0.4,
+      "unit": "g"
+    },
+    "pirinc": {
+      "cal": 365,
+      "protein": 7.1,
+      "carb": 80,
+      "fat": 0.7,
+      "fiber": 1.3,
+      "sugar": 0.1,
+      "unit": "g"
+    },
+    "yulaf": {
+      "cal": 389,
+      "protein": 16.9,
+      "carb": 66,
+      "fat": 6.9,
+      "fiber": 10.6,
+      "sugar": 0.9,
+      "unit": "g"
+    },
+    "cikolata": {
+      "cal": 546,
+      "protein": 4.9,
+      "carb": 61,
+      "fat": 31,
+      "fiber": 7,
+      "sugar": 48,
+      "unit": "g"
+    },
+    "cips": {
+      "cal": 536,
+      "protein": 7,
+      "carb": 53,
+      "fat": 35,
+      "fiber": 4.8,
+      "sugar": 0.3,
+      "unit": "g"
+    },
+    "kurabiye": {
+      "cal": 502,
+      "protein": 7,
+      "carb": 64,
+      "fat": 25,
+      "fiber": 2.3,
+      "sugar": 30,
+      "unit": "g"
+    },
+    "kek": {
+      "cal": 371,
+      "protein": 3.5,
+      "carb": 53,
+      "fat": 15,
+      "fiber": 1.5,
+      "sugar": 30,
+      "unit": "g"
+    },
+    "dondurma": {
+      "cal": 207,
+      "protein": 3.5,
+      "carb": 24,
+      "fat": 11,
+      "fiber": 0.7,
+      "sugar": 21,
+      "unit": "g"
+    },
+    "baklava": {
+      "cal": 430,
+      "protein": 6,
+      "carb": 50,
+      "fat": 25,
+      "fiber": 2,
+      "sugar": 25,
+      "unit": "g"
+    },
+    "kunefe": {
+      "cal": 380,
+      "protein": 8,
+      "carb": 45,
+      "fat": 20,
+      "fiber": 1,
+      "sugar": 25,
+      "unit": "g"
+    },
+    "sutlac": {
+      "cal": 120,
+      "protein": 3.5,
+      "carb": 20,
+      "fat": 3,
+      "fiber": 0.2,
+      "sugar": 14,
+      "unit": "g"
+    },
+    "mercimek corbasi": {
+      "cal": 70,
+      "protein": 4,
+      "carb": 12,
+      "fat": 1.5,
+      "fiber": 3,
+      "sugar": 2,
+      "unit": "ml"
+    },
+    "ezogelin corbasi": {
+      "cal": 65,
+      "protein": 3.5,
+      "carb": 10,
+      "fat": 1.8,
+      "fiber": 2,
+      "sugar": 1.5,
+      "unit": "ml"
+    },
+    "yayla corbasi": {
+      "cal": 85,
+      "protein": 3,
+      "carb": 12,
+      "fat": 3,
+      "fiber": 0.5,
+      "sugar": 2,
+      "unit": "ml"
+    },
+    "tarhana corbasi": {
+      "cal": 55,
+      "protein": 2.5,
+      "carb": 8,
+      "fat": 1.5,
+      "fiber": 1,
+      "sugar": 1,
+      "unit": "ml"
+    },
+    "menemen": {
+      "cal": 120,
+      "protein": 6,
+      "carb": 8,
+      "fat": 7,
+      "fiber": 2,
+      "sugar": 3,
+      "unit": "g"
+    },
+    "omlet": {
+      "cal": 154,
+      "protein": 11,
+      "carb": 1,
+      "fat": 12,
+      "fiber": 0,
+      "sugar": 1,
+      "unit": "g"
+    },
+    "sucuklu yumurta": {
+      "cal": 280,
+      "protein": 16,
+      "carb": 2,
+      "fat": 23,
+      "fiber": 0,
+      "sugar": 1,
+      "unit": "g"
+    },
+    "kuru fasulye": {
+      "cal": 140,
+      "protein": 8,
+      "carb": 22,
+      "fat": 3,
+      "fiber": 7,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "nohutlu pilav": {
+      "cal": 180,
+      "protein": 6,
+      "carb": 30,
+      "fat": 4,
+      "fiber": 4,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "tavuklu pilav": {
+      "cal": 200,
+      "protein": 12,
+      "carb": 25,
+      "fat": 6,
+      "fiber": 1,
+      "sugar": 1,
+      "unit": "g"
+    },
+    "musakka": {
+      "cal": 160,
+      "protein": 8,
+      "carb": 12,
+      "fat": 9,
+      "fiber": 2,
+      "sugar": 3,
+      "unit": "g"
+    },
+    "dolma": {
+      "cal": 140,
+      "protein": 3,
+      "carb": 20,
+      "fat": 5,
+      "fiber": 3,
+      "sugar": 3,
+      "unit": "g"
+    },
+    "sarma": {
+      "cal": 130,
+      "protein": 3,
+      "carb": 18,
+      "fat": 5,
+      "fiber": 2,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "kofte patates": {
+      "cal": 320,
+      "protein": 15,
+      "carb": 30,
+      "fat": 16,
+      "fiber": 3,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "tantuni": {
+      "cal": 290,
+      "protein": 18,
+      "carb": 22,
+      "fat": 15,
+      "fiber": 2,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "gozleme": {
+      "cal": 250,
+      "protein": 7,
+      "carb": 35,
+      "fat": 9,
+      "fiber": 2,
+      "sugar": 2,
+      "unit": "g"
+    },
+    "poğaça": {
+      "cal": 310,
+      "protein": 7,
+      "carb": 35,
+      "fat": 16,
+      "fiber": 1.5,
+      "sugar": 3,
+      "unit": "g"
+    },
+    "acma": {
+      "cal": 290,
+      "protein": 7,
+      "carb": 38,
+      "fat": 12,
+      "fiber": 1.5,
+      "sugar": 5,
+      "unit": "g"
+    },
+    "cay": {
+      "cal": 1,
+      "protein": 0,
+      "carb": 0.2,
+      "fat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "ml"
+    },
+    "turk kahvesi": {
+      "cal": 2,
+      "protein": 0.1,
+      "carb": 0.3,
+      "fat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "ml"
+    },
+    "kola": {
+      "cal": 42,
+      "protein": 0,
+      "carb": 10.6,
+      "fat": 0,
+      "fiber": 0,
+      "sugar": 10.6,
+      "unit": "ml"
+    },
+    "fanta": {
+      "cal": 48,
+      "protein": 0,
+      "carb": 12,
+      "fat": 0,
+      "fiber": 0,
+      "sugar": 12,
+      "unit": "ml"
+    },
+    "portakal suyu": {
+      "cal": 45,
+      "protein": 0.7,
+      "carb": 10,
+      "fat": 0.2,
+      "fiber": 0.2,
+      "sugar": 8,
+      "unit": "ml"
+    },
+    "elma suyu": {
+      "cal": 46,
+      "protein": 0.1,
+      "carb": 11,
+      "fat": 0.1,
+      "fiber": 0.2,
+      "sugar": 10,
+      "unit": "ml"
+    },
+    "su": {
+      "cal": 0,
+      "protein": 0,
+      "carb": 0,
+      "fat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "ml"
+    },
+    "soda": {
+      "cal": 0,
+      "protein": 0,
+      "carb": 0,
+      "fat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "unit": "ml"
+    },
+    "enerji icecegi": {
+      "cal": 45,
+      "protein": 0,
+      "carb": 11,
+      "fat": 0,
+      "fiber": 0,
+      "sugar": 11,
+      "unit": "ml"
+    },
+    "smoothie": {
+      "cal": 80,
+      "protein": 2,
+      "carb": 18,
+      "fat": 0.5,
+      "fiber": 2,
+      "sugar": 12,
+      "unit": "ml"
+    },
+    "salep": {
+      "cal": 120,
+      "protein": 2,
+      "carb": 22,
+      "fat": 3,
+      "fiber": 0.5,
+      "sugar": 15,
+      "unit": "ml"
+    },
+    "boza": {
+      "cal": 65,
+      "protein": 1.5,
+      "carb": 14,
+      "fat": 0.5,
+      "fiber": 0.5,
+      "sugar": 8,
+      "unit": "ml"
+    }
+  },
+  "exercises": {
+    "walking": {
+      "met": 3.5,
+      "name": "Yuruyus",
+      "icon": "🚶"
+    },
+    "running": {
+      "met": 9.8,
+      "name": "Kosu",
+      "icon": "🏃"
+    },
+    "cycling": {
+      "met": 7.5,
+      "name": "Bisiklet",
+      "icon": "🚴"
+    },
+    "swimming": {
+      "met": 8.0,
+      "name": "Yuzme",
+      "icon": "🏊"
+    },
+    "weight": {
+      "met": 3.5,
+      "name": "Agirlik",
+      "icon": "🏋️"
+    },
+    "yoga": {
+      "met": 2.5,
+      "name": "Yoga",
+      "icon": "🧘"
+    },
+    "pilates": {
+      "met": 3.0,
+      "name": "Pilates",
+      "icon": "🤸"
+    },
+    "hiit": {
+      "met": 11.0,
+      "name": "HIIT",
+      "icon": "💥"
+    },
+    "tennis": {
+      "met": 7.3,
+      "name": "Tenis",
+      "icon": "🎾"
+    },
+    "basketball": {
+      "met": 6.5,
+      "name": "Basketbol",
+      "icon": "🏀"
+    },
+    "football": {
+      "met": 7.0,
+      "name": "Futbol",
+      "icon": "⚽"
+    },
+    "boxing": {
+      "met": 9.0,
+      "name": "Kickboks",
+      "icon": "🥊"
+    },
+    "jump_rope": {
+      "met": 10.0,
+      "name": "Ip Atlama",
+      "icon": "🪢"
+    },
+    "hiking": {
+      "met": 6.0,
+      "name": "Doga Yuruyusu",
+      "icon": "🥾"
+    },
+    "dancing": {
+      "met": 5.0,
+      "name": "Dans",
+      "icon": "💃"
+    },
+    "rowing": {
+      "met": 7.0,
+      "name": "Kurek",
+      "icon": "🚣"
+    },
+    "elliptical": {
+      "met": 5.5,
+      "name": "Eliptik",
+      "icon": "🏃"
+    },
+    "zumba": {
+      "met": 6.5,
+      "name": "Zumba",
+      "icon": "💃"
+    }
+  },
+  "nutritionCategories": {
+    "fruit": [
+      {
+        "name": "Elma",
+        "cal": 52,
+        "protein": 0.3,
+        "carb": 14,
+        "fat": 0.2,
+        "fiber": 2.4,
+        "sugar": 10
+      },
+      {
+        "name": "Muz",
+        "cal": 89,
+        "protein": 1.1,
+        "carb": 23,
+        "fat": 0.3,
+        "fiber": 2.6,
+        "sugar": 12
+      },
+      {
+        "name": "Portakal",
+        "cal": 47,
+        "protein": 0.9,
+        "carb": 12,
+        "fat": 0.1,
+        "fiber": 2.4,
+        "sugar": 9
+      },
+      {
+        "name": "Cilek",
+        "cal": 32,
+        "protein": 0.7,
+        "carb": 8,
+        "fat": 0.3,
+        "fiber": 2,
+        "sugar": 5
+      },
+      {
+        "name": "Uzum",
+        "cal": 69,
+        "protein": 0.7,
+        "carb": 18,
+        "fat": 0.2,
+        "fiber": 0.9,
+        "sugar": 16
+      },
+      {
+        "name": "Kiraz",
+        "cal": 50,
+        "protein": 1,
+        "carb": 12,
+        "fat": 0.3,
+        "fiber": 1.6,
+        "sugar": 8
+      },
+      {
+        "name": "Seftali",
+        "cal": 39,
+        "protein": 0.9,
+        "carb": 10,
+        "fat": 0.3,
+        "fiber": 1.5,
+        "sugar": 8
+      },
+      {
+        "name": "Kavun",
+        "cal": 34,
+        "protein": 0.8,
+        "carb": 8,
+        "fat": 0.2,
+        "fiber": 0.9,
+        "sugar": 8
+      },
+      {
+        "name": "Karpuz",
+        "cal": 30,
+        "protein": 0.6,
+        "carb": 8,
+        "fat": 0.2,
+        "fiber": 0.4,
+        "sugar": 6
+      },
+      {
+        "name": "Ananas",
+        "cal": 50,
+        "protein": 0.5,
+        "carb": 13,
+        "fat": 0.1,
+        "fiber": 1.4,
+        "sugar": 10
+      },
+      {
+        "name": "Avokado",
+        "cal": 160,
+        "protein": 2,
+        "carb": 9,
+        "fat": 15,
+        "fiber": 7,
+        "sugar": 0.7
+      },
+      {
+        "name": "Limon",
+        "cal": 29,
+        "protein": 1.1,
+        "carb": 9,
+        "fat": 0.3,
+        "fiber": 2.8,
+        "sugar": 2.5
+      },
+      {
+        "name": "Nar",
+        "cal": 83,
+        "protein": 1.7,
+        "carb": 19,
+        "fat": 1.2,
+        "fiber": 4,
+        "sugar": 14
+      },
+      {
+        "name": "Incir",
+        "cal": 74,
+        "protein": 0.8,
+        "carb": 19,
+        "fat": 0.3,
+        "fiber": 2.9,
+        "sugar": 16
+      },
+      {
+        "name": "Erik",
+        "cal": 46,
+        "protein": 0.7,
+        "carb": 11,
+        "fat": 0.3,
+        "fiber": 1.4,
+        "sugar": 10
+      }
+    ],
+    "veg": [
+      {
+        "name": "Domates",
+        "cal": 18,
+        "protein": 0.9,
+        "carb": 3.9,
+        "fat": 0.2,
+        "fiber": 1.2,
+        "sugar": 2.6
+      },
+      {
+        "name": "Salatalik",
+        "cal": 15,
+        "protein": 0.7,
+        "carb": 3.6,
+        "fat": 0.1,
+        "fiber": 0.5,
+        "sugar": 1.7
+      },
+      {
+        "name": "Biber",
+        "cal": 20,
+        "protein": 0.9,
+        "carb": 4.6,
+        "fat": 0.2,
+        "fiber": 1.7,
+        "sugar": 2.4
+      },
+      {
+        "name": "Havuc",
+        "cal": 41,
+        "protein": 0.9,
+        "carb": 10,
+        "fat": 0.2,
+        "fiber": 2.8,
+        "sugar": 4.7
+      },
+      {
+        "name": "Brokoli",
+        "cal": 34,
+        "protein": 2.8,
+        "carb": 7,
+        "fat": 0.4,
+        "fiber": 2.6,
+        "sugar": 1.7
+      },
+      {
+        "name": "Ispanak",
+        "cal": 23,
+        "protein": 2.9,
+        "carb": 3.6,
+        "fat": 0.4,
+        "fiber": 2.2,
+        "sugar": 0.4
+      },
+      {
+        "name": "Marul",
+        "cal": 15,
+        "protein": 1.4,
+        "carb": 2.9,
+        "fat": 0.2,
+        "fiber": 1.3,
+        "sugar": 1.8
+      },
+      {
+        "name": "Lahana",
+        "cal": 25,
+        "protein": 1.3,
+        "carb": 6,
+        "fat": 0.1,
+        "fiber": 2.5,
+        "sugar": 3.2
+      },
+      {
+        "name": "Kabak",
+        "cal": 17,
+        "protein": 1.2,
+        "carb": 3.1,
+        "fat": 0.1,
+        "fiber": 1,
+        "sugar": 2.2
+      },
+      {
+        "name": "Patlican",
+        "cal": 25,
+        "protein": 1,
+        "carb": 6,
+        "fat": 0.2,
+        "fiber": 3,
+        "sugar": 3.5
+      },
+      {
+        "name": "Fasulye",
+        "cal": 31,
+        "protein": 1.8,
+        "carb": 7,
+        "fat": 0.1,
+        "fiber": 2.7,
+        "sugar": 3.6
+      },
+      {
+        "name": "Bezelye",
+        "cal": 81,
+        "protein": 5.4,
+        "carb": 14,
+        "fat": 0.4,
+        "fiber": 5.7,
+        "sugar": 5.7
+      },
+      {
+        "name": "Misir",
+        "cal": 86,
+        "protein": 3.2,
+        "carb": 19,
+        "fat": 1.2,
+        "fiber": 2.7,
+        "sugar": 6.3
+      },
+      {
+        "name": "Mantar",
+        "cal": 22,
+        "protein": 3.1,
+        "carb": 3.3,
+        "fat": 0.3,
+        "fiber": 1,
+        "sugar": 2
+      },
+      {
+        "name": "Sogan",
+        "cal": 40,
+        "protein": 1.1,
+        "carb": 9,
+        "fat": 0.1,
+        "fiber": 1.7,
+        "sugar": 4.2
+      }
+    ],
+    "grain": [
+      {
+        "name": "Pirinc",
+        "cal": 365,
+        "protein": 7.1,
+        "carb": 80,
+        "fat": 0.7,
+        "fiber": 1.3,
+        "sugar": 0.1
+      },
+      {
+        "name": "Bulgur",
+        "cal": 342,
+        "protein": 12,
+        "carb": 76,
+        "fat": 1.3,
+        "fiber": 12,
+        "sugar": 0.4
+      },
+      {
+        "name": "Yulaf",
+        "cal": 389,
+        "protein": 16.9,
+        "carb": 66,
+        "fat": 6.9,
+        "fiber": 10.6,
+        "sugar": 0.9
+      },
+      {
+        "name": "Makarna",
+        "cal": 131,
+        "protein": 5,
+        "carb": 25,
+        "fat": 1.1,
+        "fiber": 1.8,
+        "sugar": 0.6
+      },
+      {
+        "name": "Ekmek",
+        "cal": 265,
+        "protein": 9,
+        "carb": 49,
+        "fat": 3.2,
+        "fiber": 2.7,
+        "sugar": 5
+      },
+      {
+        "name": "Simit",
+        "cal": 290,
+        "protein": 9,
+        "carb": 52,
+        "fat": 5,
+        "fiber": 2.5,
+        "sugar": 6
+      },
+      {
+        "name": "Eriste",
+        "cal": 138,
+        "protein": 4.5,
+        "carb": 25,
+        "fat": 2,
+        "fiber": 1.2,
+        "sugar": 0.8
+      },
+      {
+        "name": "Kuskus",
+        "cal": 112,
+        "protein": 3.8,
+        "carb": 23,
+        "fat": 0.2,
+        "fiber": 1.4,
+        "sugar": 0.1
+      },
+      {
+        "name": "Kinoa",
+        "cal": 120,
+        "protein": 4.4,
+        "carb": 21,
+        "fat": 1.9,
+        "fiber": 2.8,
+        "sugar": 0
+      },
+      {
+        "name": "Misir unu",
+        "cal": 365,
+        "protein": 9.4,
+        "carb": 73,
+        "fat": 3.9,
+        "fiber": 7.3,
+        "sugar": 0.6
+      }
+    ],
+    "nut": [
+      {
+        "name": "Ceviz",
+        "cal": 654,
+        "protein": 15,
+        "carb": 14,
+        "fat": 65,
+        "fiber": 6.7,
+        "sugar": 2.6
+      },
+      {
+        "name": "Findik",
+        "cal": 628,
+        "protein": 15,
+        "carb": 17,
+        "fat": 61,
+        "fiber": 9.7,
+        "sugar": 4.3
+      },
+      {
+        "name": "Badem",
+        "cal": 579,
+        "protein": 21,
+        "carb": 22,
+        "fat": 50,
+        "fiber": 12.5,
+        "sugar": 4.4
+      },
+      {
+        "name": "Fistik",
+        "cal": 567,
+        "protein": 26,
+        "carb": 16,
+        "fat": 49,
+        "fiber": 8.5,
+        "sugar": 4.7
+      },
+      {
+        "name": "Kaju",
+        "cal": 553,
+        "protein": 18,
+        "carb": 30,
+        "fat": 44,
+        "fiber": 3.3,
+        "sugar": 5.9
+      },
+      {
+        "name": "Kuru uzum",
+        "cal": 299,
+        "protein": 3.1,
+        "carb": 79,
+        "fat": 0.5,
+        "fiber": 3.7,
+        "sugar": 59
+      },
+      {
+        "name": "Kuru kayisi",
+        "cal": 241,
+        "protein": 3.4,
+        "carb": 63,
+        "fat": 0.5,
+        "fiber": 7.3,
+        "sugar": 53
+      },
+      {
+        "name": "Kuru incir",
+        "cal": 249,
+        "protein": 3.3,
+        "carb": 64,
+        "fat": 0.9,
+        "fiber": 9.8,
+        "sugar": 48
+      },
+      {
+        "name": "Cekirdek",
+        "cal": 584,
+        "protein": 21,
+        "carb": 20,
+        "fat": 51,
+        "fiber": 8.6,
+        "sugar": 0
+      },
+      {
+        "name": "Leblebi",
+        "cal": 387,
+        "protein": 19,
+        "carb": 61,
+        "fat": 6,
+        "fiber": 12,
+        "sugar": 11
+      }
+    ],
+    "meat": [
+      {
+        "name": "Tavuk gogsu",
+        "cal": 165,
+        "protein": 31,
+        "carb": 0,
+        "fat": 3.6,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Tavuk but",
+        "cal": 226,
+        "protein": 25,
+        "carb": 0,
+        "fat": 15,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Dana eti",
+        "cal": 250,
+        "protein": 26,
+        "carb": 0,
+        "fat": 17,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Kuzu eti",
+        "cal": 294,
+        "protein": 25,
+        "carb": 0,
+        "fat": 21,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Kiyma",
+        "cal": 250,
+        "protein": 26,
+        "carb": 0,
+        "fat": 17,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Sucuk",
+        "cal": 452,
+        "protein": 20,
+        "carb": 2,
+        "fat": 40,
+        "fiber": 0,
+        "sugar": 1
+      },
+      {
+        "name": "Pastirma",
+        "cal": 250,
+        "protein": 30,
+        "carb": 0,
+        "fat": 14,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Salam",
+        "cal": 325,
+        "protein": 15,
+        "carb": 2,
+        "fat": 28,
+        "fiber": 0,
+        "sugar": 1
+      },
+      {
+        "name": "Sosis",
+        "cal": 301,
+        "protein": 12,
+        "carb": 2,
+        "fat": 27,
+        "fiber": 0,
+        "sugar": 1
+      },
+      {
+        "name": "Kofte",
+        "cal": 280,
+        "protein": 22,
+        "carb": 8,
+        "fat": 19,
+        "fiber": 1,
+        "sugar": 1
+      },
+      {
+        "name": "Doner",
+        "cal": 250,
+        "protein": 20,
+        "carb": 12,
+        "fat": 15,
+        "fiber": 1,
+        "sugar": 2
+      },
+      {
+        "name": "Yumurta",
+        "cal": 155,
+        "protein": 13,
+        "carb": 1.1,
+        "fat": 11,
+        "fiber": 0,
+        "sugar": 1.1
+      },
+      {
+        "name": "Peynir",
+        "cal": 402,
+        "protein": 25,
+        "carb": 1.3,
+        "fat": 33,
+        "fiber": 0,
+        "sugar": 0.5
+      },
+      {
+        "name": "Lor peyniri",
+        "cal": 98,
+        "protein": 11,
+        "carb": 3.4,
+        "fat": 4.3,
+        "fiber": 0,
+        "sugar": 3
+      },
+      {
+        "name": "Yoğurt",
+        "cal": 59,
+        "protein": 10,
+        "carb": 3.6,
+        "fat": 0.4,
+        "fiber": 0,
+        "sugar": 3.2
+      }
+    ],
+    "fish": [
+      {
+        "name": "Somon",
+        "cal": 208,
+        "protein": 20,
+        "carb": 0,
+        "fat": 13,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Hamsi",
+        "cal": 148,
+        "protein": 20,
+        "carb": 0,
+        "fat": 7,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Ton baligi",
+        "cal": 132,
+        "protein": 28,
+        "carb": 0,
+        "fat": 1,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Sardalya",
+        "cal": 185,
+        "protein": 21,
+        "carb": 0,
+        "fat": 11,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Alabalik",
+        "cal": 168,
+        "protein": 20,
+        "carb": 0,
+        "fat": 9,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Levrek",
+        "cal": 97,
+        "protein": 18,
+        "carb": 0,
+        "fat": 2,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Cipura",
+        "cal": 96,
+        "protein": 18,
+        "carb": 0,
+        "fat": 2.3,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Palamut",
+        "cal": 157,
+        "protein": 20,
+        "carb": 0,
+        "fat": 8,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Uskumru",
+        "cal": 305,
+        "protein": 19,
+        "carb": 0,
+        "fat": 26,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Karides",
+        "cal": 99,
+        "protein": 24,
+        "carb": 0.2,
+        "fat": 0.3,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Kalamar",
+        "cal": 92,
+        "protein": 16,
+        "carb": 3,
+        "fat": 1.4,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Midye",
+        "cal": 172,
+        "protein": 24,
+        "carb": 7.4,
+        "fat": 4.5,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Yengec",
+        "cal": 97,
+        "protein": 19,
+        "carb": 0,
+        "fat": 1.5,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Istakoz",
+        "cal": 89,
+        "protein": 19,
+        "carb": 0,
+        "fat": 0.9,
+        "fiber": 0,
+        "sugar": 0
+      },
+      {
+        "name": "Ahtapot",
+        "cal": 82,
+        "protein": 15,
+        "carb": 2.2,
+        "fat": 1,
+        "fiber": 0,
+        "sugar": 0
+      }
+    ]
+  }
+}
